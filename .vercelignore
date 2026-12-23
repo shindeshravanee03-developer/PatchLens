@@ -1,0 +1,6 @@
+*.pyc
+.venv/
+venv/
+.git/
+.DS_Store
+.ipynb_checkpoints/
